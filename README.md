@@ -21,7 +21,7 @@ I leverage next-gen **Ai-Supported** testing tools, manage mobile device farms, 
 
 | 🛠️ Custom Framework | 📱 Mobile Mastery | 🤖 Next-Gen QA & AI | 🔒 Performance & Security |
 | :--- | :--- | :--- | :--- |
-| Forking & Optimization | iOS/Android Hardware Tests | Ai-Supported Automation | Performance Profiling |
+| Forking & Optimization | iOS/Android Hardware Tests | Ai-Supported Automation | Performance Testing & Profiling |
 | Open-Source Customization | ADB & IDB Protocols | Mobile Device Farm Setup | App Layer PCI-DSS Tests |
 | PCI-DSS Compliance | Log Analysis | AI-Native Test Case Gen | System Optimization |
 
