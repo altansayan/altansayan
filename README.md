@@ -1,6 +1,6 @@
 # 🥷 Hi there, I'm Altan Sezer Ayan!
 
-### Senior QA Manager | Test Architect | Developer-Rooted Quality Leader
+### QA Expert | Test Architect | Developer-Rooted Quality Leader
 
 I am a Developer-rooted **Quality Manager and Test Architect** with over 12 years of experience. I specialize in building end-to-end quality frameworks, especially for high-traffic Fintech, Banking (PF), and Enterprise ecosystems.
 
